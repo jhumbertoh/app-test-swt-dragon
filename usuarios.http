@@ -1,0 +1,25 @@
+### Listar todos los usuarios
+GET http://localhost:3000/usuarios
+
+### Crear nuevo usuario
+POST http://localhost:3000/usuarios
+Content-Type: application/json
+
+{
+  "nombre": "Usuario de Prueba",
+  "email": "prueba@example.com",
+  "edad": 25
+}
+
+### Actualizar usuario (ejemplo: ID=1)
+PUT http://localhost:3000/usuarios/1
+Content-Type: application/json
+
+{
+  "nombre": "Usuario Actualizado",
+  "email": "actualizado@example.com",
+  "edad": 30
+}
+
+### Eliminar usuario (ejemplo: ID=1)
+DELETE http://localhost:3000/usuarios/7

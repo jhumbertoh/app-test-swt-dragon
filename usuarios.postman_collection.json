@@ -1,0 +1,54 @@
+{
+  "info": {
+    "name": "API Usuarios",
+    "_postman_id": "12345678-abcd-efgh-ijkl-1234567890ab",
+    "description": "Colección para probar el CRUD de usuarios",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Listar usuarios",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/usuarios"
+      }
+    },
+    {
+      "name": "Crear usuario",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nombre\": \"Usuario de Prueba\",\n  \"email\": \"prueba@example.com\",\n  \"edad\": 25\n}"
+        },
+        "url": "http://localhost:3000/usuarios"
+      }
+    },
+    {
+      "name": "Actualizar usuario",
+      "request": {
+        "method": "PUT",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nombre\": \"Usuario Actualizado\",\n  \"email\": \"actualizado@example.com\",\n  \"edad\": 30\n}"
+        },
+        "url": "http://localhost:3000/usuarios/1"
+      }
+    },
+    {
+      "name": "Eliminar usuario",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": "http://localhost:3000/usuarios/1"
+      }
+    }
+  ]
+}
